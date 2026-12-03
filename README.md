@@ -118,6 +118,11 @@ crosshair-overlay/
 - This tool does not read or write game folders, profiles, or process memory.
 - Keep personal tweaks in the gitignored `config.json`. Only generic defaults belong in `config.example.json`.
 
+
+## Fix (3 December 2026)
+
+The first run drew a small dark square in the screen centre and hid the crosshair. The click-through helper set `WS_EX_LAYERED` on the inner Tk window (`winfo_id()`) without a colour key, which covered the real top-level window. Transparency and opacity are now applied only to the top-level HWND with `SetLayeredWindowAttributes` (colour key + alpha). Tk's `-transparentcolor` and `-alpha` are no longer combined.
+
 ## TODO (not in this increment)
 
 - **Multiple presets** — switch between saved looks (color, size, style) with a hotkey or a small menu.
