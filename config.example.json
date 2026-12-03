@@ -1,0 +1,13 @@
+{
+  "style": "cross",
+  "color": "#00FF88",
+  "size": 16,
+  "thickness": 2,
+  "gap": 4,
+  "opacity": 0.95,
+  "offset_x": 0,
+  "offset_y": 0,
+  "monitor": 0,
+  "toggle_hotkey": "F8",
+  "quit_hotkey": "Ctrl+Shift+Q"
+}
